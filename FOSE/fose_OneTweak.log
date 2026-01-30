@@ -1,0 +1,34 @@
+FOSEPlugin_Query
+FOSEPlugin_Load
+OneTweak version 2.1.0.3
+OneTweakHost::OneTweakHost
+OneTweakHost::SetDPIAware
+Fallout3Host::Fallout3Host
+OneTweakConfig::ReadConfig
+Fallout3Config::OnReadConfig
+OneTweakHost::Run
+OneTweakDriver::OneTweakDriver
+Setting "bAlwaysActive" = 0
+Setting "bFull Screen" = 0
+Setting "iSize H" = 1080
+Setting "iSize W" = 1920
+OneTweakDriver::HookCreateWindowExA
+OneTweakDriver::HookSetWindowPos
+Window 0x00120736: ClassName "Fallout3", WindowName: "Fallout3"
+Found game window: 0x00120736
+Window dwStyle: 0x14C00000
+Window dwExStyle: 0x00000100
+Borderless Window dwStyle: 0x14000000
+Borderless Window dwExStyle: 0x00000000
+Borderless fullscreen window mode active for window 0x00120736
+DirectInput set to NonExclusive mode
+DirectInput set to NonExclusive mode
+OneTweakDriver::HookCreateWindowExA
+Window 0x00130860: ClassName "Fallout3", WindowName: ""
+OneTweakDriver::HookSetWindowPos
+Hooks disabled
+OneTweakDriver::~OneTweakDriver
+Show mouse cursor
+Fallout3Host::~Fallout3Host
+OneTweakConfig::~OneTweakConfig
+OneTweakHost::~OneTweakHost
